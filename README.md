@@ -1,5 +1,10 @@
 ## Hi there 👋
-
+• Engineering student navigating the intersection of Data, Design, and Product.
+• Learning SQL, Analytics, and business problem solving one project at a time.
+• UI/UX designer with experience building real-world digital solutions.
+• Strong believer in ownership, execution, and continuous learning.
+• Interested in analytics, product strategy, and startup ecosystems.
+• Building things that solve actual problems, not just portfolio pieces.
 <!--
 **nightowl2310/nightowl2310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
